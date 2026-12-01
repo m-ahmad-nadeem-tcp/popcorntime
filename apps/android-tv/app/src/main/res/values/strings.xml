@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The app's text lives in the desktop dictionaries (the "tv" section of
+    packages/translator/src/en.jsonc) and reaches Android through
+    scripts/import_desktop_strings.py. Only what the dictionaries can't hold stays here.
+-->
+<resources>
+    <string name="app_name" translatable="false">Popcorn Time</string>
+
+    <!-- Plurals: the dictionary format has no plural forms. -->
+    <plurals name="settings_favorites_count">
+        <item quantity="one">%1$d favorite</item>
+        <item quantity="other">%1$d favorites</item>
+    </plurals>
+</resources>
